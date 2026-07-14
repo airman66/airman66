@@ -1,4 +1,8 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="light.svg">
+  <img src="dark.svg" width="100%" alt="Artyom — WordPress developer">
+</picture>
 
 <!--
 **airman66/airman66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
